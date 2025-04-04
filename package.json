@@ -1,6 +1,6 @@
 {
 	"dependencies": {
-		"vite": "5.2.13",
+		"vite": "5.4.17",
 		"y-indexeddb": "9.0.12",
 		"y-webrtc": "10.3.0",
 		"yjs": "13.6.15"
