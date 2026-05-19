@@ -363,8 +363,8 @@ packages:
       terser:
         optional: true
 
-  ws@8.17.0:
-    resolution: {integrity: sha512-uJq6108EgZMAl20KagGkzCKfMEjxmKvZHG7Tlq0Z6nOky7YF7aq4mOx6xK8TJ/i1LeK4Qus7INktacctDgY8Ow==}
+  ws@8.20.1:
+    resolution: {integrity: sha512-It4dO0K5v//JtTXuPkfEOaI3uUN87iYPnqo/ZzqCoG3g8uhA66QUMs/SrM0YK7/NAu+r4LMh/9dq2A7k+rHs+w==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -649,7 +649,7 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  ws@8.17.0:
+  ws@8.20.1:
     optional: true
 
   y-indexeddb@9.0.12(yjs@13.6.15):
@@ -669,7 +669,7 @@ snapshots:
       y-protocols: 1.0.6(yjs@13.6.15)
       yjs: 13.6.15
     optionalDependencies:
-      ws: 8.17.0
+      ws: 8.20.1
     transitivePeerDependencies:
       - bufferutil
       - supports-color
